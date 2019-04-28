@@ -6,3 +6,5 @@
 + 환경변수/alias
 + pipeline/background/redirection
 + future plans
+
+> test 환경 : Ubuntu 18.04 (not VM), vi editor with jellybean skin
