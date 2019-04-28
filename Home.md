@@ -1,7 +1,7 @@
 # Welcome to the Rshell wiki!
 
 + [설계 paper](https://github.com/RDCPP/Rshell/wiki/%EC%84%A4%EA%B3%84-paper)
-+ 표현
++ [표현](https://github.com/RDCPP/Rshell/wiki/%ED%91%9C%ED%98%84)
 + 명령어
 + 환경변수/alias
 + pipeline/background/redirection
